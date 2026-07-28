@@ -81,7 +81,7 @@
       <nav
         class="container mx-auto px-4 py-3 flex items-center justify-between"
       >
-        <!-- Logo -->
+        <!-- Logo[cite: 1] -->
         <a href="#" class="flex items-center gap-3">
           <img
             src="imagens/novo-logo.jpg.jfif"
@@ -103,7 +103,7 @@
           >
             <a href="#" class="hover:text-tiffany-blue transition">Home</a>
 
-            <!-- Menu Dropdown -->
+            <!-- Menu Dropdown Principal -->
             <div class="relative py-2">
               <button
                 id="dropdown-btn"
@@ -128,20 +128,55 @@
                 </svg>
               </button>
 
+              <!-- Caixa do Dropdown -->
               <div
                 id="dropdown-menu"
-                class="absolute left-0 mt-2 w-56 bg-white dark:bg-neutral-800 rounded-2xl shadow-xl border border-delicate-pink/10 hidden z-30 overflow-hidden"
+                class="absolute left-0 mt-2 w-60 bg-white dark:bg-neutral-800 rounded-2xl shadow-xl border border-delicate-pink/10 hidden z-30 overflow-visible"
               >
-                <a
-                  href="natal.html"
-                  class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
-                  >🎄 Especial de Natal</a
-                >
-                <a
-                  href="pascoa.html"
-                  class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
-                  >🐰 Especial de Páscoa</a
-                >
+                <!-- SUBMENU: Datas Comemorativas (Abre ao passar o mouse) -->
+                <div class="relative group/sub">
+                  <a
+                    href="#"
+                    class="flex items-center justify-between px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition rounded-t-2xl"
+                  >
+                    <span>🎁 Datas Comemorativas</span>
+                    <svg
+                      class="w-4 h-4 text-neutral-400"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 5l7 7-7 7"
+                      ></path>
+                    </svg>
+                  </a>
+
+                  <!-- Caixa interna que abre ao lado (Hover) -->
+                  <div
+                    class="absolute left-full top-0 ml-1 w-52 bg-white dark:bg-neutral-800 rounded-2xl shadow-xl border border-delicate-pink/10 hidden group-hover/sub:block z-40 overflow-hidden"
+                  >
+                    <a
+                      href="natal.html"
+                      class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
+                      >🎄 Especial de Natal</a
+                    >
+                    <a
+                      href="pascoa.html"
+                      class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
+                      >🐰 Especial de Páscoa</a
+                    >
+                    <a
+                      href="diadospais.html"
+                      class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
+                      >👔 Especial Dia dos Pais</a
+                    >
+                  </div>
+                </div>
+
                 <a
                   href="festas.html"
                   class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
@@ -154,7 +189,7 @@
                 >
                 <a
                   href="diaadia.html"
-                  class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition"
+                  class="block px-5 py-3 text-sm text-dark-text dark:text-white hover:bg-cream-bg dark:hover:bg-neutral-700 transition rounded-b-2xl"
                   >🌸 Outros / Dia a Dia</a
                 >
               </div>
@@ -176,7 +211,7 @@
             >
           </div>
 
-          <!-- Botão Dark Mode -->
+          <!-- Botão Dark Mode[cite: 1] -->
           <button
             id="theme-toggle"
             type="button"
@@ -207,7 +242,7 @@
             </svg>
           </button>
 
-          <!-- Botão Menu Mobile (Hamburger) -->
+          <!-- Botão Menu Mobile (Hamburger)[cite: 1] -->
           <button
             id="mobile-menu-btn"
             type="button"
@@ -232,7 +267,7 @@
         </div>
       </nav>
 
-      <!-- Painel do Menu Mobile -->
+      <!-- Painel do Menu Mobile[cite: 1] -->
       <div
         id="mobile-menu"
         class="md:hidden hidden bg-cream-bg dark:bg-dark-bg border-t border-delicate-pink/20 py-4 px-4 space-y-4 shadow-inner"
@@ -250,18 +285,33 @@
             Cardápio
           </p>
           <div class="flex flex-col space-y-2 pl-2">
-            <a
-              href="natal.html"
-              class="block hover:text-tiffany-blue transition text-sm"
-              onclick="toggleMobileMenu()"
-              >🎄 Especial de Natal</a
-            >
-            <a
-              href="pascoa.html"
-              class="block hover:text-tiffany-blue transition text-sm"
-              onclick="toggleMobileMenu()"
-              >🐰 Especial de Páscoa</a
-            >
+            <!-- Bloco Mobile Datas Comemorativas -->
+            <div class="pl-2 border-l-2 border-delicate-pink/30 space-y-2 my-1">
+              <p
+                class="text-xs font-bold text-dark-text/60 dark:text-dark-text-light/60 uppercase tracking-wider"
+              >
+                🎁 Datas Comemorativas
+              </p>
+              <a
+                href="natal.html"
+                class="block hover:text-tiffany-blue transition text-sm"
+                onclick="toggleMobileMenu()"
+                >🎄 Especial de Natal</a
+              >
+              <a
+                href="pascoa.html"
+                class="block hover:text-tiffany-blue transition text-sm"
+                onclick="toggleMobileMenu()"
+                >🐰 Especial de Páscoa</a
+              >
+              <a
+                href="diadospais.html"
+                class="block hover:text-tiffany-blue transition text-sm"
+                onclick="toggleMobileMenu()"
+                >👔 Especial Dia dos Pais</a
+              >
+            </div>
+
             <a
               href="festas.html"
               class="block hover:text-tiffany-blue transition text-sm"
@@ -310,12 +360,12 @@
     </header>
 
     <main>
-      <!-- SEÇÃO HERO -->
+      <!-- SEÇÃO HERO[cite: 1] -->
       <section class="container mx-auto px-4 pt-12 md:pt-16">
         <div
           class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-5xl mx-auto"
         >
-          <!-- TEXTO E BOTÕES (Esquerda no Desktop) -->
+          <!-- TEXTO E BOTÕES (Esquerda no Desktop)[cite: 1] -->
           <div
             class="w-full space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start order-1"
           >
@@ -352,7 +402,7 @@
             </div>
           </div>
 
-          <!-- IMAGEM LIMPA (Direita no Desktop) -->
+          <!-- IMAGEM LIMPA (Direita no Desktop)[cite: 1] -->
           <div class="w-full flex justify-center order-2">
             <div class="w-full max-w-sm flex justify-center items-center">
               <img
@@ -365,7 +415,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO SOBRE NÓS -->
+      <!-- SEÇÃO SOBRE NÓS[cite: 1] -->
       <section id="sobre" class="scroll-mt-24 container mx-auto px-4 py-16">
         <div
           class="bg-soft-cream dark:bg-dark-soft-cream rounded-4xl p-8 md:p-12 shadow-sm max-w-5xl mx-auto"
@@ -448,7 +498,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO SABORES -->
+      <!-- SEÇÃO SABORES[cite: 1] -->
       <section
         id="sabores"
         class="scroll-mt-24 bg-white dark:bg-dark-bg py-16 md:py-24 transition-colors duration-500"
@@ -473,7 +523,7 @@
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Sabor Café -->
+            <!-- Sabor Café[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -501,7 +551,7 @@
               </p>
             </div>
 
-            <!-- Sabor Leite -->
+            <!-- Sabor Leite[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -529,7 +579,7 @@
               </p>
             </div>
 
-            <!-- Sabor Maracujá -->
+            <!-- Sabor Maracujá[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -552,11 +602,11 @@
               <p
                 class="text-xs text-dark-text/70 dark:text-dark-text-light/80 mt-1"
               >
-                Delicioso sabor azedinho e tropical feito com a fruta pura.
+                Deliciouso sabor azedinho e tropical feito com a fruta pura.
               </p>
             </div>
 
-            <!-- Sabor Paçoquinha -->
+            <!-- Sabor Paçoquinha[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -583,7 +633,7 @@
               </p>
             </div>
 
-            <!-- Sabor Panetone -->
+            <!-- Sabor Panetone[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -611,7 +661,7 @@
               </p>
             </div>
 
-            <!-- Opção Salgada -->
+            <!-- Opção Salgada[cite: 1] -->
             <div
               class="bg-cream-bg dark:bg-neutral-800 p-4 rounded-3xl shadow-md border border-delicate-pink/10 flex flex-col items-center text-center"
             >
@@ -642,7 +692,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO FEEDBACK RÁPIDO (CATA-CLIENTES) -->
+      <!-- SEÇÃO FEEDBACK RÁPIDO[cite: 1] -->
       <section class="container mx-auto px-4 py-8 max-w-4xl">
         <div
           class="bg-soft-cream dark:bg-dark-soft-cream rounded-4xl p-8 text-center shadow-sm border border-delicate-pink/10"
@@ -669,7 +719,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO INSTAGRAM -->
+      <!-- SEÇÃO INSTAGRAM[cite: 1] -->
       <section
         class="container mx-auto px-4 py-16 bg-[#edf7f6] dark:bg-zinc-900 rounded-4xl my-12 overflow-hidden transition-colors duration-500"
       >
@@ -727,7 +777,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO CONTATO -->
+      <!-- SEÇÃO CONTATO[cite: 1] -->
       <section
         id="contato"
         class="scroll-mt-24 container mx-auto px-4 py-16 text-center bg-soft-cream dark:bg-dark-soft-cream rounded-4xl max-w-4xl shadow-inner my-12 transition-colors duration-500"
@@ -775,7 +825,7 @@
         </div>
       </section>
 
-      <!-- SEÇÃO CONVITE PARA FEEDBACK -->
+      <!-- SEÇÃO CONVITE PARA FEEDBACK[cite: 1] -->
       <section class="container mx-auto px-4 py-12 text-center max-w-3xl">
         <div
           class="bg-white dark:bg-neutral-800 p-8 rounded-4xl border border-delicate-pink/25 shadow-sm space-y-4 transition-colors duration-500"
@@ -810,7 +860,7 @@
     </footer>
 
     <script>
-      // 1. Dropdown Menu (Desktop)
+      // 1. Dropdown Menu (Desktop)[cite: 1]
       function toggleDropdown(event) {
         event.stopPropagation();
         const menu = document.getElementById("dropdown-menu");
@@ -819,7 +869,7 @@
         btn.setAttribute("aria-expanded", !menu.classList.contains("hidden"));
       }
 
-      // 2. Cardápio Hero (Abre dropdown no desktop ou menu mobile no celular)
+      // 2. Cardápio Hero[cite: 1]
       function openCardapio(event) {
         event.stopPropagation();
         if (window.innerWidth < 768) {
@@ -832,7 +882,7 @@
         }
       }
 
-      // 3. Mobile Menu
+      // 3. Mobile Menu[cite: 1]
       const mobileMenuBtn = document.getElementById("mobile-menu-btn");
       const mobileMenu = document.getElementById("mobile-menu");
       function toggleMobileMenu() {
@@ -847,7 +897,7 @@
         toggleMobileMenu();
       });
 
-      // 4. Fechar menus ao clicar fora
+      // 4. Fechar menus ao clicar fora[cite: 1]
       window.onclick = function (event) {
         const menu = document.getElementById("dropdown-menu");
         const btn = document.getElementById("dropdown-btn");
@@ -871,7 +921,7 @@
         }
       };
 
-      // 5. Dark Mode Toggle
+      // 5. Dark Mode Toggle[cite: 1]
       const themeToggleBtn = document.getElementById("theme-toggle");
       const darkIcon = document.getElementById("theme-toggle-dark-icon");
       const lightIcon = document.getElementById("theme-toggle-light-icon");
